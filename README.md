@@ -5,8 +5,6 @@
 <rect x="12" y="12" width="28" height="28" rx="6" fill="#FF5E00"/>
 </svg>
 
-<br><br>
-
 <img width="858" height="795" alt="Main" src="https://github.com/user-attachments/assets/d93738fd-0f55-4683-ba6d-d4cde8f074ac" />
 <svg width="858" height="795" viewBox="0 0 858 795" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g clip-path="url(#clip0_12_46)">
@@ -36,8 +34,6 @@
 </clipPath>
 </defs>
 </svg>
-
-<br></br>
 
 <img width="858" height="106" alt="Footer" src="https://github.com/user-attachments/assets/cdd5bc5c-e1f4-45d0-b19f-78344eee3f8a" />
 <svg width="858" height="106" viewBox="0 0 858 106" fill="none" xmlns="http://www.w3.org/2000/svg">
